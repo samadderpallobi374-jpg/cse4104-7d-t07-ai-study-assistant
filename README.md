@@ -21,3 +21,13 @@ StudyGenie is a full-stack, AI-integrated web application designed to act as a p
 - **Backend:** Node.js + Express.js
 - **Database:** MongoDB
 - **AI Integration:** OpenAI API / Gemini API
+  
+## Project Objectives
+
+- **To automate the process of summarizing long study texts.
+- **To generate practice MCQs using AI for self-assessment.
+- **To provide a secure and personalized dashboard for students.
+
+## Repository Structure
+
+** /docs - Contains SRS and System Design documents
