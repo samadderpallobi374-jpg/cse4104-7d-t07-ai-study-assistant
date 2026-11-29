@@ -31,3 +31,24 @@ StudyGenie is a full-stack, AI-integrated web application designed to act as a p
 ## Repository Structure
 
 ** /docs - Contains SRS and System Design documents
+
+
+## Repository Structure
+
+- **/frontend** - React.js application (Coming soon)
+- **/backend** - Node.js API server (Coming soon)
+- **/database** - MongoDB schemas (Coming soon)
+- **/documentation** - SRS and Reports
+- **/diagrams** - System Design Diagrams
+- **/design** - UI/UX Design Document
+
+## Development Plan
+
+- **Week 06:** Backend Development
+- **Week 07:** Frontend Development
+- **Week 08:** AI Integration
+- **Week 09:** Feature Completion
+- **Week 10:** Testing & Debugging
+- **Week 11:** Deployment
+
+Add project completion detailsClarify each folder’s contents
